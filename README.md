@@ -14,7 +14,9 @@ leaves it. It was called fcstd-viewer-web up to version 0.2.
 | STL (binary or text) | `.stl` | a single mesh without colour, with edge lines |
 | 3MF | `.3mf` | the objects with their names, units and colours, with edge lines |
 
-The same viewer for Nextcloud: [CAD Viewer 3D](https://github.com/caco3/CADViewer3D).
+The same viewer for Nextcloud: [CAD Viewer 3D](https://github.com/caco3/CADViewer3D), available on the
+[Nextcloud App Store](https://apps.nextcloud.com/apps/cadviewer3d) (install it under *Apps*, or `php occ app:install cadviewer3d`).
+This repository is only the standalone web viewer; it is not published on the App Store itself.
 
 ![The viewer showing a model of a kids' play room, with the object tree](docs/screenshot.png)
 
